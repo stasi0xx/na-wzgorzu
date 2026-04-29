@@ -132,7 +132,7 @@ export function BookingCta() {
               >
                 {property.copy.bookingHeading}
               </h2>
-              <p className="text-sage text-lg mb-10 leading-relaxed">
+              <p className="text-cream text-lg mb-10 leading-relaxed">
                 {property.copy.bookingSubhead}
               </p>
 
@@ -143,18 +143,18 @@ export function BookingCta() {
                 >
                   od <span className="text-amber">{property.pricing.displayFrom}</span>
                 </p>
-                <p className="text-sage text-sm mt-2">{property.pricing.displaySuffix}</p>
+                <p className="text-cream text-sm mt-2">{property.pricing.displaySuffix}</p>
               </div>
 
               {summary?.valid && (
                 <div className="p-6 bg-forest rounded-2xl border border-cream/10">
                   <div className="flex justify-between items-baseline gap-4 mb-3">
-                    <span className="text-sage text-sm">{nightsLabel(summary.nights)}</span>
+                    <span className="text-cream text-sm">{nightsLabel(summary.nights)}</span>
                     <span className="text-cream font-bold text-2xl">
                       {summary.total.toLocaleString("pl-PL")} zł
                     </span>
                   </div>
-                  <p className="text-sage/60 text-xs">
+                  <p className="text-cream/85 text-xs">
                     {property.cancellationPolicy}
                   </p>
                 </div>
@@ -264,8 +264,8 @@ export function BookingCta() {
                     {formState === "submitting"
                       ? "Wysyłanie..."
                       : canBook
-                      ? property.copy.bookingSubmit
-                      : "Wypełnij formularz"}
+                        ? property.copy.bookingSubmit
+                        : "Wypełnij formularz"}
                   </button>
 
                   <p className="text-sage/55 text-xs text-center leading-relaxed">

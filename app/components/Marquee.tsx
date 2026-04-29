@@ -12,10 +12,10 @@ export function Marquee() {
         {items.map((item, i) => (
           <span
             key={i}
-            className="text-[0.62rem] tracking-[0.28em] text-sage/60 font-medium uppercase inline-flex items-center"
+            className="text-xs tracking-[0.28em] text-cream font-medium uppercase inline-flex items-center"
           >
             {item}
-            <span className="text-amber/30 mx-6">·</span>
+            <span className="text-amber/55 mx-6">·</span>
           </span>
         ))}
       </div>

@@ -3,11 +3,11 @@
 @theme inline {
   --font-sans: var(--font-outfit);
 
-  --color-forest: #f4efe4;
-  --color-cream:  #1b1e18;
-  --color-amber:  #c9933a;
-  --color-sage:   #4d6344;
-  --color-card:   #ebe5d6;
+  --color-forest: #0d0a07;
+  --color-cream:  #f5ede0;
+  --color-amber:  #c8791a;
+  --color-sage:   #7a6045;
+  --color-card:   #1a1208;
 
   --animate-marquee:         marquee 32s linear infinite;
   --animate-marquee-reverse: marquee-reverse 32s linear infinite;
@@ -27,43 +27,41 @@
 
 html {
   scroll-behavior: smooth;
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 body {
-  background-color: #f4efe4;
-  color: #1b1e18;
+  background-color: #0d0a07;
+  color: #f5ede0;
   font-family: var(--font-outfit, sans-serif);
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background-color: #c9933a;
-  color: #f4efe4;
+  background-color: #c8791a;
+  color: #0d0a07;
 }
 
 ::-webkit-scrollbar { width: 4px; }
-::-webkit-scrollbar-track { background: #f4efe4; }
-::-webkit-scrollbar-thumb { background: rgba(201,147,58,0.45); border-radius: 2px; }
+::-webkit-scrollbar-track { background: #0d0a07; }
+::-webkit-scrollbar-thumb { background: rgba(200,121,26,0.45); border-radius: 2px; }
 
-/* ── react-day-picker — forest theme ───────────────────────────────────── */
-.booking-calendar {
+/* ── react-day-picker — bali dark theme ─────────────────────────────────── */
+/* Variables must be on .rdp-root (same specificity but descendant beats parent) */
+.booking-calendar .rdp-root {
+  width: 100%;
+  --rdp-month-width: 100%;
   --rdp-accent-color:            #c9933a;
-  --rdp-accent-background-color: rgba(201, 147, 58, 0.12);
-  --rdp-range_start-color:       #f4efe4;
-  --rdp-range_end-color:         #f4efe4;
-  --rdp-range_middle-color:      #1b1e18;
+  --rdp-accent-background-color: rgba(201, 147, 58, 0.18);
+  --rdp-range_start-color:       #0c0e09;
+  --rdp-range_end-color:         #0c0e09;
+  --rdp-range_middle-color:      #f0ead9;
   --rdp-range_start-date-background-color: #c9933a;
   --rdp-range_end-date-background-color:   #c9933a;
   --rdp-today-color:             #c9933a;
   --rdp-outside-opacity:         0.35;
   --rdp-disabled-opacity:        0.22;
   --rdp-day_button-border-radius: 0.4rem;
-}
-
-.booking-calendar .rdp-root {
-  width: 100%;
-  --rdp-month-width: 100%;
 }
 
 .booking-calendar .rdp-month_grid {
@@ -84,7 +82,7 @@ body {
 }
 
 .booking-calendar .rdp-weekday {
-  color: #4d6344;
+  color: #7a6045;
   font-size: 0.72rem;
   font-weight: 500;
   text-transform: uppercase;
@@ -93,19 +91,54 @@ body {
 
 .booking-calendar .rdp-button_previous,
 .booking-calendar .rdp-button_next {
-  color: #4d6344;
+  color: #7a6045;
   border-radius: 0.5rem;
 }
 
 .booking-calendar .rdp-button_previous:hover,
 .booking-calendar .rdp-button_next:hover {
-  background-color: rgba(27, 30, 24, 0.06);
-  color: #1b1e18;
+  background-color: rgba(245, 237, 224, 0.08);
+  color: #f5ede0;
 }
 
 .booking-calendar .rdp-month_caption {
   font-size: 0.9rem;
   font-weight: 600;
-  color: #1b1e18;
+  color: #f5ede0;
   letter-spacing: 0.02em;
+}
+
+/* Direct overrides — bypass CSS variable cascade issues */
+.booking-calendar .rdp-chevron {
+  fill: #c9933a;
+}
+.booking-calendar .rdp-today:not(.rdp-outside) {
+  color: #c9933a;
+}
+.booking-calendar .rdp-range_start,
+.booking-calendar .rdp-range_end {
+  background: transparent;
+}
+.booking-calendar .rdp-range_start .rdp-day_button,
+.booking-calendar .rdp-range_end .rdp-day_button {
+  background-color: #c9933a;
+  color: #0c0e09;
+  border-color: #c9933a;
+}
+.booking-calendar .rdp-range_middle {
+  background-color: rgba(201, 147, 58, 0.18);
+}
+.booking-calendar .rdp-range_middle .rdp-day_button {
+  color: #f0ead9;
+}
+.booking-calendar .rdp-range_start.rdp-range_end .rdp-day_button {
+  background-color: #c9933a;
+}
+.booking-calendar .rdp-outside.rdp-range_start,
+.booking-calendar .rdp-outside.rdp-range_end,
+.booking-calendar .rdp-outside.rdp-range_middle {
+  opacity: 1;
+}
+.booking-calendar .rdp-selected .rdp-day_button {
+  border-color: #c9933a;
 }

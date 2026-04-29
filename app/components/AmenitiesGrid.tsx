@@ -55,7 +55,7 @@ export function AmenitiesGrid() {
                 >
                   {amenity.label}
                 </p>
-                <p className={`text-sm leading-snug ${amenity.image ? "text-white/65" : "text-sage"}`}>{amenity.desc}</p>
+                <p className={`text-sm leading-snug ${amenity.image ? "text-white/80" : "text-cream/65"}`}>{amenity.desc}</p>
               </div>
             </div>
           );

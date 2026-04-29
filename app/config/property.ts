@@ -8,44 +8,44 @@ export const property = {
   // META & SEO
   // ----------------------------------------------------------
   meta: {
-    title: "Pod Orzechem — Dom Wypoczynkowy Chudzewo",
+    title: "Na Wzgórzu | Domki z Bali — Jacuzzi, Bania, SPA",
     description:
-      "Dom Wypoczynkowy Pod Orzechem w Chudzewie. 200 m², 8–12 osób, prywatna sauna, taras 30 m². Idealne na eventy, urodziny i wypoczynek. Rezerwacje online.",
+      "Drewniane domki z bali w Bieszczadach — Polańczyk. Prywatne jacuzzi, bania ogrzewana drewnem, SPA i masaże. Do 6 osób. Rezerwacje bezpośrednie online.",
     language: "pl",
   },
 
   // ----------------------------------------------------------
   // PODSTAWOWE INFO
   // ----------------------------------------------------------
-  name: "Pod Orzechem",
-  location: "Chudzewo, Mazury",
-  tagline: "Miejsce, gdzie czas zwalnia.",
+  name: "Na Wzgórzu",
+  location: "Polańczyk, Bieszczady",
+  tagline: "Gdzie góry spotykają się z ogniem i parą.",
   description:
-    "Dom Wypoczynkowy Pod Orzechem w Chudzewie — z dala od zgiełku, wśród ciszy i zieleni Mazur.",
+    "Drewniane domki z bali na wzgórzu — jacuzzi, bania i cisza Bieszczad na wyciągnięcie ręki.",
   narrative:
-    "Tutaj czas nabiera innego znaczenia. Każdy poranek przynosi spokój, którego szukasz od lat. Każdy wieczór przy kominku to chwila tylko dla siebie. Nie ma pilnych maili. Nie ma korków. Jest tylko cisza, zieleń i ty.",
+    "Tu nie ma pośpiechu. Jest para unosząca się nad jacuzzi i zapach drewna z bani. Jest widok na bieszczadzkie wzgórza i cisza, której szukałeś od miesięcy. Zanurzasz się w gorącej wodzie, patrzysz w gwiazdy i rozumiesz — tutaj czas nie istnieje.",
 
   // ----------------------------------------------------------
   // DANE OBIEKTU
   // ----------------------------------------------------------
   capacity: {
-    min: 8,
-    max: 12,
+    min: 2,
+    max: 6,
   },
   area: {
-    interior: "200 m²",
-    terrace: "30 m²",
+    interior: "do uzupełnienia",
+    terrace: "do uzupełnienia",
   },
-  distanceToLake: "450 m",
+  distanceToLake: "8,5 km do Zalewu Solina",
 
   // ----------------------------------------------------------
   // KONTAKT
   // ----------------------------------------------------------
   contact: {
-    phones: ["+48 500 116 667", "+48 530 921 138"],
-    email: "chudzewo@gmail.com",
-    facebook: "https://facebook.com",
-    instagram: "https://instagram.com",
+    phones: ["+48 503 012 663"],
+    email: "nawzgorzudomkizbali@gmail.com",
+    facebook: "https://www.facebook.com/na.wzgorzu.domki.z.bali",
+    instagram: "https://www.instagram.com",
   },
 
   // ----------------------------------------------------------
@@ -54,18 +54,18 @@ export const property = {
   pricing: {
     currency: "zł",
     seasons: [
-      { months: [1, 2, 3, 11, 12], rate: 450 },  // off-season
-      { months: [4, 10],           rate: 550 },  // wiosna/jesień
-      { months: [5, 9],            rate: 620 },  // maj/wrzesień
-      { months: [6],               rate: 700 },  // wczesne lato
-      { months: [7, 8],            rate: 850 },  // peak
+      { months: [1, 2, 3, 11, 12], rate: 580 },
+      { months: [4, 10],           rate: 580 },
+      { months: [5, 9],            rate: 580 },
+      { months: [6],               rate: 580 },
+      { months: [7, 8],            rate: 580 },
     ],
-    weekendSurcharge: 80,  // piątek + sobota
+    weekendSurcharge: 0,
     minNights: 2,
     maxNights: 14,
-    maxGuests: 12,
-    displayFrom: "450 zł",
-    displaySuffix: "za noc · cena zmienia się sezonowo",
+    maxGuests: 6,
+    displayFrom: "580 zł",
+    displaySuffix: "za noc · rezerwacja bezpośrednia",
   },
 
   cancellationPolicy: "Bezpłatne odwołanie do 7 dni przed przyjazdem",
@@ -74,10 +74,10 @@ export const property = {
   // STATYSTYKI (sekcja Description)
   // ----------------------------------------------------------
   stats: [
-    { value: "8–12", label: "Osób" },
-    { value: "200 m²", label: "Powierzchnia" },
-    { value: "30 m²", label: "Taras" },
-    { value: "450 m", label: "Do jeziora" },
+    { value: "2–6",       label: "Osób" },
+    { value: "Bieszczady", label: "Lokalizacja" },
+    { value: "Jacuzzi + Bania", label: "Wellness" },
+    { value: "8,5 km",   label: "Zapora Solina" },
   ],
 
   // ----------------------------------------------------------
@@ -86,34 +86,34 @@ export const property = {
   amenities: [
     {
       id: "nature",
-      label: "Przyroda i spokój",
-      desc: "Dom otoczony zielenią, z dala od zgiełku miast",
-      image: "/images/przyroda.jpg",
+      label: "Widok na góry",
+      desc: "Domki na wzgórzu z panoramą bieszczadzkich lasów",
+      image: "/na-wzgorzu/widok.jpg",
       large: true,
     },
     {
-      id: "wifi",
-      label: "Szybki WiFi",
-      desc: "Światłowód 100 Mb/s",
-      image: null,
+      id: "jacuzzi",
+      label: "Prywatne jacuzzi",
+      desc: "Zewnętrzne jacuzzi z widokiem na las",
+      image: "/na-wzgorzu/jacuzii.jpg",
     },
     {
-      id: "sauna",
-      label: "Prywatna sauna",
-      desc: "Fińska, opałana drewnem",
-      image: "https://picsum.photos/seed/wood-sauna-dark/600/600",
+      id: "bania",
+      label: "Bania drewniana",
+      desc: "Ogrzewana drewnem, tradycyjna rosyjska bania",
+      image: null,
     },
     {
       id: "parking",
       label: "Parking",
-      desc: "2 miejsca w garażu + kilka na posesji",
+      desc: "Bezpłatny parking przy domkach",
       image: null,
     },
     {
       id: "kitchen",
       label: "Pełna kuchnia",
-      desc: "Zabudowana, z piekarnikiem, zmywarką i ekspresem",
-      image: "https://picsum.photos/seed/minimal-kitchen-dark/1200/600",
+      desc: "Aneks z mikrofalą, lodówką, ekspresem i zmywarką",
+      image: "/na-wzgorzu/kuchnia.jpg",
       wide: true,
     },
   ],
@@ -122,47 +122,47 @@ export const property = {
   // MARQUEE — tagi przewijające się w pasku
   // ----------------------------------------------------------
   marquee: [
-    "SAUNA FIŃSKA",
-    "PEŁNA KUCHNIA",
-    "8-12 OSÓB",
+    "JACUZZI",
+    "BANIA DREWNIANA",
+    "DO 6 OSÓB",
     "SZYBKI WIFI",
-    "GARAŻ + PARKING",
-    "KOMINEK",
-    "TARAS 30 M²",
-    "EVENTY",
-    "URODZINY",
-    "BABY SHOWER",
-    "PREZENTACJE FIRMOWE",
-    "200 M² POWIERZCHNI",
+    "PARKING",
+    "GRILL",
+    "TARAS Z WIDOKIEM",
+    "SPA & MASAŻE",
+    "BIESZCZADY",
+    "ZAPORA SOLINA 8,5 KM",
+    "WIDOK NA GÓRY",
+    "CZYNNE CAŁY ROK",
   ],
 
   // ----------------------------------------------------------
   // KARTY ZDJĘCIOWE (sekcja Description)
   // ----------------------------------------------------------
   descriptionCards: [
-    { image: "/images/domek-front.jpg",     caption: "Dom otoczony zielenią",    note: "4 rowery do dyspozycji" },
-    { image: "/images/grill.jpg",           caption: "Grill elektryczny",        note: "Na tarasie, do dyspozycji gości" },
-    { image: "/images/fota2.jpg",           caption: "Wnętrze z charakterem",    note: "Ekologiczne produkty (za dodatkową opłatą)" },
-    { image: "/images/inside/foto1.jpg",    caption: "Kominek na wieczory",      note: "Drewno i węgiel zapewnione" },
-    { image: "/images/inside/foto3.jpg",    caption: "Przestronna kuchnia",      note: "Grill elektryczny do dyspozycji" },
-    { image: "/images/fota.jpg",            caption: "Jezioro 450 m stąd",       note: "Wędki dostępne dla gości" },
-    { image: "/images/sypialnia.jpg",       caption: "Sypialnia",                note: "Ciche poranki, miękka pościel" },
-    { image: "/images/taras.jpg",           caption: "30 m² tarasu",             note: "Palenisko na tarasie" },
-    { image: "/images/salon.jpg",           caption: "Salon",                    note: "Boisko do siatkówki na terenie" },
-    { image: "/images/domek-front-2.jpg",   caption: "Dom w każdej porze roku",  note: "Zima, wiosna, lato, jesień" },
+    { image: "/na-wzgorzu/zewnatrz-latem.jpg",       caption: "Domek w letniej zieleni",         note: "Dwa niezależne domki z bali" },
+    { image: "/na-wzgorzu/jacuzii.jpg",               caption: "Jacuzzi na świeżym powietrzu",    note: "Podgrzewane całą dobę" },
+    { image: "/na-wzgorzu/taras.jpg",                 caption: "Taras z widokiem na wzgórza",     note: "Grill do dyspozycji gości" },
+    { image: "/na-wzgorzu/salon.jpg",                 caption: "Przytulny salon",                 note: "Sofa, TV, ciepłe wnętrze" },
+    { image: "/na-wzgorzu/kuchnia.jpg",               caption: "W pełni wyposażona kuchnia",      note: "Lodówka, mikrofalówka, ekspres" },
+    { image: "/na-wzgorzu/widok.jpg",                 caption: "Bieszczady za oknem",             note: "Niezapomniany widok na góry" },
+    { image: "/na-wzgorzu/sypialnia.jpg",             caption: "Sypialnia",                       note: "Ciche noce w górach" },
+    { image: "/na-wzgorzu/zewn%C4%85trz%20zim%C4%85.jpg", caption: "Domek zimą",              note: "Otwarty cały rok" },
+    { image: "/na-wzgorzu/widok1.jpg",                caption: "Panorama bieszczadzkich wzgórz",  note: "Idealne miejsce na odpoczynek" },
+    { image: "/na-wzgorzu/zjezdzalnia.jpg",           caption: "Atrakcje dla dzieci",             note: "Plac zabaw na posesji" },
   ],
 
   // ----------------------------------------------------------
   // GALERIA
   // ----------------------------------------------------------
   gallery: [
-    { src: "/images/domek-front-2.jpg",  alt: "Domek Pod Orzechem" },
-    { src: "/images/inside/foto1.jpg",   alt: "Wnętrze — salon" },
-    { src: "/images/rzepak-domek.jpg",   alt: "Domek wśród natury" },
-    { src: "/images/inside/foto2.jpg",   alt: "Sypialnia główna" },
-    { src: "/images/inside/foto3.jpg",   alt: "Kuchnia i jadalnia" },
-    { src: "/images/rzepak-zoom.jpg",    alt: "Okolica — Mazury" },
-    { src: "/images/domek-front.jpg",    alt: "Taras i ogród" },
+    { src: "/na-wzgorzu/zewnatrz-latem.jpg",  alt: "Domki Na Wzgórzu latem" },
+    { src: "/na-wzgorzu/jacuzii.jpg",          alt: "Jacuzzi zewnętrzne" },
+    { src: "/na-wzgorzu/widok.jpg",            alt: "Widok na Bieszczady" },
+    { src: "/na-wzgorzu/salon.jpg",            alt: "Salon w domku" },
+    { src: "/na-wzgorzu/kuchnia.jpg",          alt: "Kuchnia" },
+    { src: "/na-wzgorzu/taras.jpg",            alt: "Taras z grillem" },
+    { src: "/na-wzgorzu/zewn%C4%85trz%20zim%C4%85.jpg", alt: "Domki zimą" },
   ],
 
   // ----------------------------------------------------------
@@ -170,22 +170,22 @@ export const property = {
   // ----------------------------------------------------------
   reviews: [
     {
-      name: "Anna Kowalska",
-      date: "Sierpień 2025",
-      text: "Niesamowite miejsce. Cisza, natura i piękny domek — dokładnie tego potrzebowaliśmy po intensywnym roku. Sauna była hitem wieczorów. Na pewno wrócimy.",
-      image: "https://picsum.photos/seed/portrait-anna/200/200",
+      name: "Marta Kowalczyk",
+      date: "Lipiec 2024",
+      text: "Cicho i spokojnie. Czysty, zadbany domek. Właściciel bardzo pomocny i przyjazny. Jacuzzi wieczorami to coś niesamowitego — gwiazdy nad głową i para unosząca się w chłodnym powietrzu. Na pewno wrócimy.",
+      image: "https://picsum.photos/seed/portrait-marta/200/200",
     },
     {
-      name: "Marek Wiśniewski",
-      date: "Lipiec 2025",
-      text: "Idealne miejsce dla rodziny. Dzieci zachwycone lasem, my zachwyceni kuchnią i kominkiem. Dom bardzo dobrze wyposażony, czysty i przytulny.",
-      image: "https://picsum.photos/seed/portrait-marek/200/200",
+      name: "Tomasz Wiśniewski",
+      date: "Sierpień 2024",
+      text: "Idealne miejsce na długi weekend we dwoje. Bania na drewnie, jacuzzi i absolutna cisza — tego właśnie szukaliśmy. Domek czysty i przytulny, z pięknymi widokami na lasy. Szczerze polecam.",
+      image: "https://picsum.photos/seed/portrait-tomasz/200/200",
     },
     {
-      name: "Katarzyna Lewandowska",
-      date: "Czerwiec 2025",
-      text: "Drugie lato tutaj i znowu zachwyt. Widok z tarasu jest bezcenny. Właściciele bardzo pomocni. Szczerze polecam każdemu, kto szuka spokoju.",
-      image: "https://picsum.photos/seed/portrait-kasia/200/200",
+      name: "Agnieszka Nowak",
+      date: "Październik 2024",
+      text: "Bieszczady jesienią to magia — a tu jeszcze jacuzzi i bania po górskim spacerze. Domki są przepiękne, właściciel bardzo pomocny. Wrócimy na zimę, bo zdjęcia ze śniegiem wyglądają bajecznie.",
+      image: "https://picsum.photos/seed/portrait-agnieszka/200/200",
     },
   ],
 
@@ -194,29 +194,29 @@ export const property = {
   // ----------------------------------------------------------
   attractions: [
     {
-      km: "1",
-      name: "Zabytkowy Kościół w Mokowie",
-      tag: "Kościół & Zwiedzanie",
-      desc: "Prywatna plaża zaledwie 450 m od domku. Krystalicznie czysta woda, wypożyczalnia kajaków i spokojne wędkowanie — wszystko w zasięgu spaceru.",
-      image: "/images/atrakcje/mokowo.jpg",
+      km: "0.2",
+      name: "Jazda konna",
+      tag: "Sport & Rekreacja",
+      desc: "Stajnia zaledwie 200 m od domków — przejażdżki konne po bieszczadzkich szlakach dla całej rodziny, również dla dzieci.",
+      image: "/na-wzgorzu/widok2.jpg",
       side: "right" as const,
       suffix: "km od domku",
     },
     {
-      km: "5",
-      name: "Dwór z XIXw. w Dyblin",
-      tag: "Szlaki & przyroda",
-      desc: "Tysiące hektarów pierwotnego mazurskiego lasu. Szlaki rowerowe i piesze prowadzą między jeziorami, wśród wiekowych sosen i cichych torfowisk.",
-      image: "/images/atrakcje/dyblin.jpg",
+      km: "8.5",
+      name: "Zapora na Solinie",
+      tag: "Jezioro & Widoki",
+      desc: "Jedna z największych zapór w Polsce — rejs statkiem, kajaki, wędkowanie i plaże nad Jeziorem Solińskim. Idealna wycieczka na pół dnia.",
+      image: "/na-wzgorzu/widok1.jpg",
       side: "left" as const,
       suffix: "km od domku",
     },
     {
-      km: "20",
-      name: "Jezioro Piaseczno",
-      tag: "Plaża & Jezioro",
-      desc: "Gotycki zamek Kapituły Warmińskiej z XIV w., klimatyczne stare miasto nad rzeką Łyną i najlepsze restauracje regionu. Idealna wycieczka na cały dzień.",
-      image: "https://picsum.photos/seed/olsztyn-castle-town/640/420",
+      km: "30",
+      name: "Skansen w Sanoku",
+      tag: "Kultura & Historia",
+      desc: "Jeden z największych skansenów w Polsce — zabytkowa architektura Podkarpacia wśród malowniczych wzgórz. Wyjątkowa wycieczka całodniowa.",
+      image: "https://picsum.photos/seed/sanok-skansen-museum/640/420",
       side: "right" as const,
       suffix: "km od domku",
     },
@@ -227,13 +227,13 @@ export const property = {
   // ----------------------------------------------------------
   copy: {
     heroCta:         "Zarezerwuj pobyt",
-    heroCtaSecondary: "Odkryj domek",
+    heroCtaSecondary: "Odkryj domki",
     bookingLabel:    "Rezerwacja",
     bookingHeading:  "Zaplanuj swój pobyt.",
     bookingSubhead:  "Rezerwacja bezpośrednia — bez pośredników i ukrytych opłat. Wybierz termin i sprawdź dostępność.",
     bookingSubmit:   "Zarezerwuj teraz",
-    footerTagline:   "Dom wypoczynkowy dla grup 8–12 osób. Rezerwacje 7 dni w tygodniu.",
-    copyright:       "© 2026 Chudzewo. Wszelkie prawa zastrzeżone.",
+    footerTagline:   "Domki wypoczynkowe dla par i rodzin. Rezerwacje 7 dni w tygodniu.",
+    copyright:       "© 2026 Na Wzgórzu. Wszelkie prawa zastrzeżone.",
   },
 
 } as const
